@@ -209,3 +209,23 @@ __marimo__/
 
 # Ignore Jupyter notebook used for experimentation
 research/trials.ipynb
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# HuggingFace cache
+hf_cache/
+E:/
+*.lock
+
+# temp files
+temp/
+*.jpg
+
+# Flask session
+flask_session/
